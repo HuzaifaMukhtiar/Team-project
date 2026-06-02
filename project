@@ -1,0 +1,18 @@
+# Create project folder
+mkdir team-project
+cd team-project
+
+# Initialize Git repository
+git init
+
+# Create some files
+echo "Hello World" > index.html
+echo "# Team Project" > README.md
+echo "console.log('hello');" > script.js
+
+# Stage and commit
+git add .
+git commit -m "Initial commit"
+
+# Create a branch for organized work (optional but good practice)
+git branch -M mainproje
